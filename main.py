@@ -23,6 +23,7 @@ NOTE = (
 
 
 def main():
+    assert len(NOTE) <= 180, "note exceeds the 180-character limit"
     path = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "."), "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(NOTE + "\n")
